@@ -1,5 +1,7 @@
 This is a testing log for version update, every sign here is still in development, further improvement will be implemented soon.
+
 Sign Explaination
+
 // : Comment / note of the current version
 *: Story/ Plot critical, required for further game main route progression
 Blue text : Newly added components ( Maps, Actors,etc….)
