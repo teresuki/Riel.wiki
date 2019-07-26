@@ -7,28 +7,12 @@ Blue text : Newly added components ( Maps, Actors,etc….)
 Green text : Resolved bugs/ inconsistency in older version.
 Red text : Bugs found in current version that have yet to be resolved.
 Purple text: Changes made for improvement.
+----
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+----
 Version 1.0:
 Map:
 - Added East Hall*
@@ -47,11 +31,6 @@ Niyume get his Student ID card at the reception desk, later requested to be at L
 
 // More student NPC will be added, long goal is Skill Tree system and improving Battle HUD.
 // Save 1 is after new game cutscene, Save 2 is after dinner cutscene.  
-
-
-
-
-
 ----
 
 
