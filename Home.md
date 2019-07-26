@@ -1,7 +1,13 @@
-Welcome to the Riel wiki!
+#  Welcome to the Riel wiki!
 
-This is a standalone RPG game made by Teresuki.
+_> This is a standalone RPG game made by Teresuki._
 
-Weekly updates on Friday and/or Sunday.
+_> Weekly updates on Friday and/or Sunday._
 
-Further updates will be posted on wiki pages.
+_> Further updates will be posted on wiki pages._
+
+
+
+
+
+
