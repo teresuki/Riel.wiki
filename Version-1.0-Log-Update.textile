@@ -16,6 +16,10 @@ Be advised that Github does not support color text, color text only readable in 
 
 ----
 Version 1.0:
+
+----
+
+
 Map:
 - Added East Hall*
 + Added Classroom, East Hall Corridors.
@@ -37,3 +41,9 @@ Niyume get his Student ID card at the reception desk, later requested to be at L
 
 
 
+
+
+
+
+
+***
