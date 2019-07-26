@@ -7,6 +7,8 @@ Blue text : Newly added components ( Maps, Actors,etc….)
 Green text : Resolved bugs/ inconsistency in older version.
 Red text : Bugs found in current version that have yet to be resolved.
 Purple text: Changes made for improvement.
+
+Be advised that Github does not support color text, color text only readable in .RTF file in game folder
 ----
 
 
