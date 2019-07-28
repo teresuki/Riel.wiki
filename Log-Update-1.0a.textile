@@ -1,0 +1,17 @@
+----
+
+Version 1.0a: (Quick add-ons)
+!https://i.imgur.com/NuLDkwk.png!
+----
+
+Map: 
+- Fixed bug where Library does not trigger when got Student Card.
+- Completed Summoning Dialouge.*
+- Added few students NPC.
+- Easter Egg?
+Item:
+- Added Patchouli.
+
+//Save 3 is before Library section.
+
+----
