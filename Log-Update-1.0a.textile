@@ -6,7 +6,7 @@ Version 1.0a: (Quick add-ons)
 
 Map: 
 - Fixed bug where Library does not trigger when got Student Card.
-- Completed Summoning Dialouge.*
+- Completed Summoning Dialogue.*
 - Added few students NPC.
 - Easter Egg?
 Item:
