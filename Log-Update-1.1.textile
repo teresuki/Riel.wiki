@@ -1,0 +1,25 @@
+----
+!https://i.imgur.com/g4YwApV.png!
+
+----
+Version 1.1
+
+----
+
+Map:
+- Added Throne Section* (Corrior, Throne Room, Throne Bedroom)
+Music:
+- Added Throne BGM. 
+Character:
+- Added King George Haarmann/ Haarmann XVII.
+!https://i.imgur.com/FzD8AnH.png!
+- Added Lyuri Rosalatte.
+!https://i.imgur.com/DtyIDH3.png!
+Story:
+After arrving at the Human castle, Niyume meets G.Haarmann, king of the human faction. There, he is on his first journey to the lair of sealed beast with Royal Lancer Lyuri.
+
+// Next update will initiate first adventure quest + Battle .
+// Remained Typos will be fixed.
+
+
+----
